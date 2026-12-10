@@ -61,7 +61,7 @@ Para uma campanha nova, criar outro redirect no `vercel.json` mudando o `utm_cam
 
 **Pendente:** marcar `generate_lead` como evento-chave no GA4 (Administrador → Eventos → estrela). O GA4 só lista o evento depois que o primeiro clique real no WhatsApp chega. Os eventos-chave `close_convert_lead` e `qualify_lead` vieram do objetivo "Gerar leads" e não são usados pelo site.
 
-Configurações feitas nos painéis (10/12/2026): retenção de dados de evento em 14 meses; GA4 vinculado ao Search Console; sitemap enviado no Search Console (11 páginas). Falta vincular Clarity ↔ GA4 (Clarity → Settings → Setup → Google Analytics), que pede autorização da conta Google.
+Configurações feitas nos painéis (10/12/2026): retenção de dados de evento em 14 meses; GA4 vinculado ao Search Console; sitemap enviado no Search Console (11 páginas). Clarity vinculado ao GA4 em 10/12/2026. Bing Webmaster Tools ligado (importado do Search Console).
 
 ## Cache
 
