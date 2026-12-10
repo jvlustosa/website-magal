@@ -91,7 +91,7 @@ description: "Quem é Daniel Magalhães: engenheiro pelo ITA, ex-tenente da For�
     "jobTitle": "Auditor Fiscal da Receita Estadual do Paraná",
     "description": "Engenheiro pelo ITA, ex-tenente da Força Aérea, ex-Auditor Federal de Finanças e Controle do Tesouro Nacional e Auditor Fiscal no Paraná.",
     "alumniOf": { "@type": "CollegeOrUniversity", "name": "Instituto Tecnológico de Aeronáutica", "alternateName": "ITA" },
-    "sameAs": ["{{ site.substack }}/", "{{ site.instagram }}", "{{ site.youtube }}"]
+    "sameAs": ["{{ site.substack }}/", "{{ site.instagram }}", "{{ site.youtube }}", "{{ site.linkedin }}"]
   }
 }
 </script>
