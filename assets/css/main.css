@@ -15,8 +15,8 @@
   --gold-soft: rgba(212, 166, 74, 0.16);
   /* Dourado legivel como texto sobre fundo claro (contraste > 4.5:1). */
   --gold-ink: #8a6520;
-  --wa: #1fa855;
-  --wa-hover: #188f47;
+  --wa: #13803f;
+  --wa-hover: #0f6b34;
   --fail: #c0533f;
   --line: rgba(17, 23, 37, 0.1);
   --line-dark: rgba(255, 255, 255, 0.12);
@@ -1222,4 +1222,107 @@ blockquote {
   margin-top: 0.5rem;
   font-size: 0.875rem;
   color: var(--muted);
+}
+
+/* Modelo de artigo: trilha, autoria, sumário, tabelas, compartilhar, autor, leia também */
+.trilha {
+  font-size: 0.85rem;
+  color: var(--muted);
+  margin-bottom: 1rem;
+}
+.trilha a {
+  color: var(--muted);
+}
+.byline {
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+.sumario {
+  background: var(--paper-2);
+  border-radius: var(--radius);
+  padding: 1rem 1.25rem;
+  margin: 1.5rem 0 2rem;
+}
+.sumario p {
+  margin: 0 0 0.5rem;
+  font-weight: 700;
+}
+.sumario ul {
+  margin: 0;
+  padding-left: 1.1rem;
+}
+.sumario li {
+  margin: 0.25rem 0;
+}
+.prose table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.25rem 0 1.75rem;
+  font-size: 0.95rem;
+  line-height: 1.45;
+}
+.prose th,
+.prose td {
+  padding: 0.6rem 0.75rem;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid var(--line);
+}
+.prose thead th {
+  background: var(--navy);
+  color: #fff;
+  font-size: 0.78rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.prose tbody tr:nth-child(even) {
+  background: var(--paper-2);
+}
+.prose td:first-child {
+  font-weight: 600;
+}
+.tabela-fonte {
+  font-size: 0.82rem;
+  color: var(--muted);
+  margin-top: -1.25rem;
+}
+@media (max-width: 600px) {
+  .prose table {
+    display: block;
+    overflow-x: auto;
+    font-size: 0.9rem;
+  }
+}
+.compartilhar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+.autor {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  padding: 1.25rem 0;
+  margin: 2rem 0;
+}
+.autor img {
+  width: 72px;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 10px;
+  flex: none;
+}
+.autor p {
+  margin: 0 0 0.35rem;
+  font-size: 0.92rem;
+}
+.autor-nome {
+  font-weight: 700;
+}
+.leia-tambem h2 {
+  font-size: 1.2rem;
 }

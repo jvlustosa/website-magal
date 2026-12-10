@@ -1,0 +1,4 @@
+{%- comment -%} Data por extenso em português. Uso: {% include data-pt.html data=page.date %} {%- endcomment -%}
+{%- assign meses = "janeiro,fevereiro,março,abril,maio,junho,julho,agosto,setembro,outubro,novembro,dezembro" | split: "," -%}
+{%- assign idx = include.data | date: "%-m" | minus: 1 -%}
+{{- include.data | date: "%-d" }} de {{ meses[idx] }} de {{ include.data | date: "%Y" -}}

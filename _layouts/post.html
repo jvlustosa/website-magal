@@ -1,11 +1,23 @@
 ---
 layout: default
 ---
+{%- assign url_abs = page.url | absolute_url -%}
+{%- assign modificado = page.last_modified_at | default: page.date -%}
 <article class="page wrap prose" itemscope itemtype="https://schema.org/Article">
+  <nav class="trilha" aria-label="Você está em">
+    <a href="{{ '/' | relative_url }}">Início</a> <span aria-hidden="true">›</span>
+    <a href="{{ '/escritos/' | relative_url }}">Escritos</a> <span aria-hidden="true">›</span>
+    <span aria-current="page">{{ page.title | truncatewords: 6 }}</span>
+  </nav>
   <header class="page-head">
-    <p class="kicker">{{ page.date | date: '%d %b %Y' }}</p>
     <h1 itemprop="headline">{{ page.title }}</h1>
     {% if page.description %}<p class="lead">{{ page.description }}</p>{% endif %}
+    <p class="byline">
+      Por <a href="{{ '/sobre/' | relative_url }}" rel="author">Daniel Magalhães</a>
+      · <time datetime="{{ page.date | date_to_xmlschema }}">{% include data-pt.html data=page.date %}</time>
+      {%- assign d1 = page.date | date: "%Y%m%d" -%}{%- assign d2 = modificado | date: "%Y%m%d" -%}
+      {% if d2 != d1 %} · atualizado em <time datetime="{{ modificado | date_to_xmlschema }}">{% include data-pt.html data=modificado %}</time>{% endif %}
+    </p>
   </header>
   <div itemprop="articleBody">
     {{ content }}
@@ -16,17 +28,58 @@ layout: default
     <a class="btn btn-ghost" href="{{ page.substack }}" rel="noopener">Ler o capítulo completo</a>
     {% endif %}
   </p>
+
+  <p class="compartilhar" data-secao="fim-do-texto">
+    <span>Compartilhar:</span>
+    <a href="https://wa.me/?text={{ page.title | append: ' ' | append: url_abs | url_encode | replace: '+', '%20' }}" target="_blank" rel="noopener">WhatsApp</a>
+    <a href="https://www.linkedin.com/sharing/share-offsite/?url={{ url_abs | url_encode }}" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="https://twitter.com/intent/tweet?url={{ url_abs | url_encode }}&amp;text={{ page.title | url_encode | replace: '+', '%20' }}" target="_blank" rel="noopener">X</a>
+  </p>
+
+  <aside class="autor" aria-label="Sobre o autor">
+    <img src="{{ site.fotos_url }}/retrato-bandeira-serio.jpg" width="72" height="90" alt="Daniel Magalhães de farda azul de tenente" loading="lazy" decoding="async">
+    <div>
+      <p class="autor-nome"><a href="{{ '/sobre/' | relative_url }}">Daniel Magalhães</a></p>
+      <p>Cearense de Fortaleza, engenheiro formado pelo ITA, ex-tenente da Força Aérea, ex-Auditor Federal de Finanças e Controle do Tesouro Nacional e Auditor Fiscal no Paraná.</p>
+      <p class="autor-redes"><a href="{{ site.instagram }}" rel="noopener">Instagram</a> · <a href="{{ site.linkedin }}" rel="noopener">LinkedIn</a> · <a href="{{ site.substack }}" rel="noopener">Substack</a></p>
+    </div>
+  </aside>
+
+  {%- assign outros = site.posts | where_exp: "p", "p.url != page.url" -%}
+  {% if outros.size > 0 %}
+  <section class="leia-tambem" aria-label="Leia também">
+    <h2>Leia também</h2>
+    <ul>
+      {% for p in outros limit: 3 %}
+      <li><a href="{{ p.url | relative_url }}">{{ p.title }}</a></li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endif %}
 </article>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
   "headline": {{ page.title | jsonify }},
+  "description": {{ page.description | jsonify }},
   "datePublished": "{{ page.date | date_to_xmlschema }}",
-  "dateModified": "{{ page.last_modified_at | default: page.date | date_to_xmlschema }}",
+  "dateModified": "{{ modificado | date_to_xmlschema }}",
   "author": { "@type": "Person", "name": "Daniel Magalhães", "url": "{{ site.url }}/sobre/" },
   "publisher": { "@type": "Person", "name": "Daniel Magalhães" },
-  "mainEntityOfPage": "{{ page.url | absolute_url }}",
+  "mainEntityOfPage": "{{ url_abs }}",
+  "inLanguage": "pt-BR",
   "image": "{% if page.image contains '://' %}{{ page.image }}{% else %}{{ page.image | default: site.fotos_url | append: '/og.png' }}{% endif %}"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Início", "item": "{{ site.url }}/" },
+    { "@type": "ListItem", "position": 2, "name": "Escritos", "item": "{{ site.url }}/escritos/" },
+    { "@type": "ListItem", "position": 3, "name": {{ page.title | jsonify }}, "item": "{{ url_abs }}" }
+  ]
 }
 </script>

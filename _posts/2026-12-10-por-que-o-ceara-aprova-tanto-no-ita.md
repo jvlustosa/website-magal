@@ -2,26 +2,33 @@
 title: "Por que o Ceará aprova tanto no ITA? Os bastidores de quem passou"
 description: "No ITA 2027, 2 em cada 5 convocados fizeram a prova no Ceará. Formado pelo ITA, conto por dentro como Fortaleza capta o aluno aos 13 anos e banca a bolsa até a aprovação."
 date: 2026-12-10 12:00:00 -0300
-last_modified_at: 2026-12-10 12:00:00 -0300
+last_modified_at: 2026-12-10 16:00:00 -0300
 publico: militar
 image: https://danielmagal-fotos.vercel.app/historia/ita-primeira-farda.jpg
 ---
-
-*Por [Daniel Magalhães](/sobre/), cearense de Fortaleza, engenheiro formado pelo ITA e Auditor Fiscal.*
 
 Todo fim de ano a cena se repete. Sai o resultado do ITA e o Brasil inteiro se "surpreende" com o Ceará. Para quem é de lá, isso deixou de ser surpresa faz tempo.
 
 Eu fui um desses meninos. Entrei nessa máquina aos 13 anos e ela só me "entregou" ao ITA aos 19. Neste texto eu explico como ela funciona, contando o que vivi por dentro.
 
+<nav class="sumario" aria-label="Neste artigo" markdown="1">
+**Neste artigo**
+
+* TOC
+{:toc}
+</nav>
+
 ## A resposta curta
 
 O Ceará aprova tanto no ITA porque Fortaleza montou, ao longo de décadas, **uma estrutura privada que acha o talento cedo e paga para ele estudar**. São cinco ingredientes:
 
-1. **Visão:** professores que, lá atrás, acreditaram que dava para aprovar cearense no vestibular mais difícil do país.
-2. **Dinheiro privado:** colégios e empresários que enxergaram o valor dessa excelência.
-3. **Aposta na base:** captação aos 12, 13 anos e bolsa integral por anos, antes de qualquer resultado.
-4. **Ambiente:** turmas de elite, material de elite e gente que vive aquilo todos os dias.
-5. **Paciência:** fazer um ano a mais de cursinho é normal; ninguém desiste do aluno no primeiro tropeço.
+| Ingrediente | Na prática |
+|---|---|
+| Visão | Professores que, lá atrás, acreditaram que dava para aprovar cearense no vestibular mais difícil do país |
+| Dinheiro privado | Colégios e empresários que enxergaram o valor dessa excelência |
+| Aposta na base | Captação aos 12, 13 anos e bolsa integral por anos, antes de qualquer resultado |
+| Ambiente | Turmas de elite, material de elite e gente que vive aquilo todos os dias |
+| Paciência | Fazer um ano a mais de cursinho é normal; ninguém desiste do aluno no primeiro tropeço |
 
 O resto deste texto é o detalhe de cada um.
 
@@ -30,6 +37,16 @@ O resto deste texto é o detalhe de cada um.
 No vestibular do ITA deste ano (turma de 2027), **2 em cada 5 convocados fizeram a prova no Ceará**: 39% das 200 vagas. Fortaleza é a capital com mais aprovados, segundo o [O Povo](https://www.opovo.com.br/noticias/ceara/2026/12/09/fortaleza-e-a-capital-com-mais-aprovacoes-no-ita-2027.html).
 
 O 1º lugar geral também é de Fortaleza: um estudante de 19 anos, do Colégio Christus, aprovado na terceira tentativa, segundo o [Repórter Ceará](https://reporterceara.com.br/2026/12/09/cearense-de-19-anos-conquista-primeiro-lugar-no-vestibular-do-ita-apos-tres-tentativas/). Guarde esse detalhe da terceira tentativa. Ele explica muita coisa.
+
+| ITA 2027 | Resultado |
+|---|---|
+| Convocados | 200 |
+| Fizeram a prova no Ceará | 39% (2 em cada 5) |
+| Capital com mais aprovados | Fortaleza |
+| 1º lugar geral | Estudante de Fortaleza, 19 anos, Colégio Christus, 3ª tentativa |
+
+Fontes: O Povo e Repórter Ceará, 09/12/2026.
+{:.tabela-fonte}
 
 ## Tudo começou com professores que viraram lenda
 
@@ -104,13 +121,15 @@ No IME eu não me adaptei. O ambiente era muito militarizado e eu me sentia pres
 
 Bastou eu comentar que queria voltar para tentar o ITA e começou o burburinho. **Na mesma hora, coordenadores de colégios diferentes me ligaram**: o Arquimedes, do Master; o Carlos Eduardo, do Farias Brito; e o Diego Honorato, o coordenador que tinha me levado para o Master e que, em 2016, estava no Ari de Sá.
 
-Fechei com o Ari de Sá, pela proximidade com o coordenador e com o supervisor. O que o colégio me deu:
+Fechei com o Ari de Sá, pela proximidade com o coordenador e com o supervisor. O que o colégio me ofereceu:
 
-- **passagem de avião de volta**, paga pelo colégio;
-- **bolsa integral**;
-- **almoço todos os dias**;
-- **bolsa integral para o meu irmão** no cursinho de medicina;
-- e a oferta de **transporte diário**, van ou táxi, que eu recusei.
+| Benefício | Aceitei? |
+|---|---|
+| Passagem de avião de volta do Rio, paga pelo colégio | Sim |
+| Bolsa integral | Sim |
+| Almoço todos os dias | Sim |
+| Bolsa integral para o meu irmão no cursinho de medicina | Sim |
+| Transporte diário, de van ou táxi | Não |
 
 Recusei por aquela cisma de gente humilde de que estaria me aproveitando. E porque transporte chama atenção: eu não queria rivalidade na turma nem pressão. Ia e voltava de ônibus com o meu irmão, e já estava de bom tamanho.
 
@@ -120,6 +139,18 @@ No fim de 2016, passei no ITA, aos 19 anos. Fechava ali um ciclo: **um menino en
   <img src="{{ site.fotos_url }}/historia/ita-primeira-farda.jpg" width="480" height="600" alt="Daniel Magalhães no primeiro dia de farda no ITA, com quepe" loading="lazy" decoding="async">
   <figcaption>Primeiro dia de farda no ITA.</figcaption>
 </figure>
+
+### Do cursinho de bairro ao ITA, ano a ano
+{:.no_toc}
+
+| Quando | Onde | O que aconteceu |
+|---|---|---|
+| 2011, aos 13 anos | Cursinho de bairro em Fortaleza | Destaque em matemática; o professor avisa o Master |
+| Fim de 2011 | CEFET, Colégio Militar e Master | 1º lugar no CEFET, aprovado no Colégio Militar e bolsa integral na turma ITA do Master |
+| Ensino médio | Turma ITA do Master | Três anos de preparação; não passou no 3º ano |
+| Ano seguinte | Extensivo no Master | Aprovado no IME e mudança para o Rio |
+| 2016 | Ari de Sá | Volta para Fortaleza com bolsa integral para tentar o ITA |
+| Fim de 2016, aos 19 anos | ITA | Aprovado |
 
 ## Por que tantos aprovados "cearenses" nem são do Ceará
 
@@ -141,6 +172,3 @@ Tudo. O que Fortaleza faz com os meninos do ITA é o que separa quem passa de qu
 
 Ninguém vira aprovado na semana da prova. A aprovação é construída na base, muito antes de o edital sair. Eu aprendi isso aos 14 anos, sentado em frente à mesa de uma diretora que apostou em mim antes de eu merecer.
 
----
-
-*Daniel Magalhães é cearense de Fortaleza, engenheiro formado pelo ITA, foi tenente da Força Aérea e Auditor Federal de Finanças e Controle do Tesouro Nacional, e hoje é Auditor Fiscal no Paraná. No Instagram: [@daniel.magal](https://www.instagram.com/daniel.magal/).*
