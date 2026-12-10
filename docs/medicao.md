@@ -8,9 +8,9 @@ Os IDs ficam em `_config.yml`, bloco `medicao`. Campo vazio = ferramenta desliga
 
 | Ferramenta | ID | Status | Onde ver |
 |---|---|---|---|
-| Google Analytics 4 | `G-W68RCBQQLF` | Ligado | analytics.google.com, conta danielmagal.concursos, propriedade **danielmagal**, fluxo "Site" |
+| Google Analytics 4 | `G-W68RCBQQLF` | Ligado | analytics.google.com, conta Google do Daniel (a mesma do magalconcursos), propriedade **danielmagal** (569056560), fluxo "Site" |
 | Microsoft Clarity | `zqxjwedo1p` | Ligado | clarity.microsoft.com, projeto **danielmagal** (mapas de calor e gravações) |
-| Google Search Console | arquivo `googleed95bd87fdafda56.html` | Prefixo `https://danielmagal.com.br/` | search.google.com/search-console |
+| Google Search Console | arquivo `googleed95bd87fdafda56.html` | Verificado (prefixo `https://danielmagal.com.br/`) | search.google.com/search-console |
 | Pixel da Meta | vazio | Desligado até começar anúncios | business.facebook.com → Gerenciador de Eventos |
 | Google Tag Manager | vazio | Opcional | só se um dia usar um contêiner próprio |
 
@@ -59,7 +59,9 @@ Para uma campanha nova, criar outro redirect no `vercel.json` mudando o `utm_cam
 
 `cta_location` e `section` vêm do atributo `data-secao`. Home: `topo`, `caminhos`, `historia`, `mapa`, `licoes`, `frase`, `escritos`, `final`. Sobre: `sobre-topo`, `sobre-origem`, `sobre-ime-ita`, `sobre-atleta`, `sobre-5`, `sobre-6`, `sobre-final`. Fim dos textos: `fim-do-texto`. Contato: `contato`. Fora de seção: `cabecalho`, `rodape`, `texto`, `pagina`.
 
-`generate_lead` está marcado como evento-chave no GA4 (é a conversão do site).
+**Pendente:** marcar `generate_lead` como evento-chave no GA4 (Administrador → Eventos → estrela). O GA4 só lista o evento depois que o primeiro clique real no WhatsApp chega. Os eventos-chave `close_convert_lead` e `qualify_lead` vieram do objetivo "Gerar leads" e não são usados pelo site.
+
+Configurações feitas nos painéis (10/12/2026): retenção de dados de evento em 14 meses; GA4 vinculado ao Search Console; sitemap enviado no Search Console (11 páginas). Falta vincular Clarity ↔ GA4 (Clarity → Settings → Setup → Google Analytics), que pede autorização da conta Google.
 
 ## Cache
 
