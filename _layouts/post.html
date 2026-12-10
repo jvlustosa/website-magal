@@ -11,7 +11,7 @@ layout: default
     {{ content }}
   </div>
   <p class="cta-row" data-secao="fim-do-texto">
-    {% include cta-whatsapp.html %}
+    {% include cta-whatsapp.html publico=page.publico %}
     {% if page.substack %}
     <a class="btn btn-ghost" href="{{ page.substack }}" rel="noopener">Ler o capítulo completo</a>
     {% endif %}
@@ -24,7 +24,7 @@ layout: default
   "headline": {{ page.title | jsonify }},
   "datePublished": "{{ page.date | date_to_xmlschema }}",
   "dateModified": "{{ page.last_modified_at | default: page.date | date_to_xmlschema }}",
-  "author": { "@type": "Person", "name": "Daniel Magalhães" },
+  "author": { "@type": "Person", "name": "Daniel Magalhães", "url": "{{ site.url }}/sobre/" },
   "publisher": { "@type": "Person", "name": "Daniel Magalhães" },
   "mainEntityOfPage": "{{ page.url | absolute_url }}",
   "image": "{% if page.image contains '://' %}{{ page.image }}{% else %}{{ page.image | default: site.fotos_url | append: '/og.png' }}{% endif %}"
