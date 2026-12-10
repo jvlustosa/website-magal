@@ -1,14 +1,14 @@
 ---
 layout: wide
-title: Sobre
+title: "Sobre mim: do ITA a Auditor Fiscal no Paraná"
 permalink: /sobre/
-description: Quem é Daniel Magalhães — ITA, Força Aérea, Tesouro Nacional e Auditor Fiscal no Paraná. A mentalidade de alto rendimento construída ao longo de 15 anos de provas.
+description: "Quem é Daniel Magalhães: engenheiro pelo ITA, ex-tenente da Força Aérea, ex-Tesouro Nacional e Auditor Fiscal no Paraná. 15 anos de provas e concursos."
 ---
 
 <section class="hero" data-secao="sobre-topo">
   <div class="wrap prose">
     <p class="kicker">Trajetória</p>
-    <h1>Sobre</h1>
+    <h1>Quem é Daniel Magalhães</h1>
     <p class="lead">Natural de Fortaleza. Formado pelo ITA. Auditor Fiscal no Paraná. Essa não é a jornada de um herói envaidecido. É a jornada de como alcancei a prosperidade por meio de provas e concursos.</p>
   </div>
 </section>
@@ -33,7 +33,7 @@ description: Quem é Daniel Magalhães — ITA, Força Aérea, Tesouro Nacional 
     <p class="kicker">De onde eu venho</p>
     <h2>Correios, futsal e um cursinho na periferia</h2>
     <p>Meu pai é funcionário dos Correios. Minha mãe sempre foi muita correria. Até os 13 anos, eu tinha convicção de que seria jogador de futsal.</p>
-    <p>No 9º ano, meus pais me matricularam num cursinho na periferia de Fortaleza, no bairro Presidente Kennedy. Lá conheci o professor Rivelino Câmara — o meu primeiro mentor.</p>
+    <p>No 9º ano, meus pais me matricularam num cursinho na periferia de Fortaleza, no bairro Presidente Kennedy. Lá conheci o professor Rivelino Câmara, o meu primeiro mentor.</p>
     <p>Fui aprovado no CEFET e no Colégio Militar de Fortaleza. Esses dois concursos ainda considero os mais importantes da minha vida. Foram os primeiros degraus da escada.</p>
   </div>
 </section>
@@ -56,10 +56,10 @@ description: Quem é Daniel Magalhães — ITA, Força Aérea, Tesouro Nacional 
     <p>Em março de 2022, já tenente da FAB, resolvi direcionar de novo as energias para mudar a realidade por meio de provas. Três anos de disciplina comparável à de um atleta de alto rendimento.</p>
     <p>A mentalidade que sustento se apoia em quatro eixos:</p>
     <ul>
-      <li><strong>Inteligência competitiva</strong> — reagir ao ambiente e adaptar-se rápido</li>
-      <li><strong>Foco de competição</strong> — concentração no que importa</li>
-      <li><strong>Performance sob fadiga</strong> — entregar mesmo cansado</li>
-      <li><strong>Ciclos de recuperação</strong> — saber resetar e voltar mais forte</li>
+      <li><strong>Inteligência competitiva</strong>: reagir ao ambiente e adaptar-se rápido</li>
+      <li><strong>Foco de competição</strong>: concentração no que importa</li>
+      <li><strong>Performance sob fadiga</strong>: entregar mesmo cansado</li>
+      <li><strong>Ciclos de recuperação</strong>: saber resetar e voltar mais forte</li>
     </ul>
     <p>CEFET · CMF (mesmo ano) → turma ITA do Master → IME → ITA → Tesouro → SEFAZ-PR → Auditor Fiscal no Paraná.</p>
     <p>Sempre estudando. Sempre evoluindo. Vivendo.</p>
@@ -76,3 +76,22 @@ description: Quem é Daniel Magalhães — ITA, Força Aérea, Tesouro Nacional 
     </p>
   </div>
 </section>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "url": "{{ site.url }}/sobre/",
+  "mainEntity": {
+    "@type": "Person",
+    "name": "Daniel Magalhães",
+    "alternateName": "Daniel Magal",
+    "url": "{{ site.url }}/",
+    "image": "{{ site.fotos_url }}/retrato-bandeira-serio.jpg",
+    "jobTitle": "Auditor Fiscal da Receita Estadual do Paraná",
+    "description": "Engenheiro pelo ITA, ex-tenente da Força Aérea, ex-Auditor Federal de Finanças e Controle do Tesouro Nacional e Auditor Fiscal no Paraná.",
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "Instituto Tecnológico de Aeronáutica", "alternateName": "ITA" },
+    "sameAs": ["{{ site.substack }}/", "{{ site.instagram }}"]
+  }
+}
+</script>

@@ -65,6 +65,11 @@ defaults:
     values:
       image: https://danielmagal-fotos.vercel.app/og.png
       sitemap: true
+  # Arquivo de verificação do Google Search Console: fica no ar, mas fora do sitemap.
+  - scope:
+      path: "googleed95bd87fdafda56.html"
+    values:
+      sitemap: false
   - scope:
       path: ""
       type: posts

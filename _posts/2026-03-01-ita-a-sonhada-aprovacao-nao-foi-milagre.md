@@ -1,6 +1,6 @@
 ---
 title: "ITA: a sonhada aprovação não foi milagre. Foi método."
-description: Quando a frustração deixou de doer e começou a construir.
+description: "Como fui aprovado no ITA depois de deixar o IME: a volta para Fortaleza, o Ari de Sá e o que mudou na minha forma de estudar."
 date: 2026-03-01
 substack: https://danielmagal.substack.com/p/ita-a-sonhada-aprovacao-nao-foi-milagre
 ---

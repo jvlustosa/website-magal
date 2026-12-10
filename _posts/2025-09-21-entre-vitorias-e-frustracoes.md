@@ -1,11 +1,11 @@
 ---
 title: "Entre vitórias e frustrações: a forja do alto desempenho"
-description: Os primeiros concursos quase sempre são os mais importantes.
+description: "CEFET e Colégio Militar de Fortaleza: por que os primeiros concursos, os concursos escada, foram os mais importantes da minha trajetória até o ITA e o fisco."
 date: 2025-09-21
 substack: https://danielmagal.substack.com/p/entre-vitorias-e-frustracoes-a-forja
 ---
 
-No mundo dos concursos de alto nível existe o *concurso escada*. Menos concorrido, salário mais modesto — e a paz para continuar subindo.
+No mundo dos concursos de alto nível existe o *concurso escada*. Menos concorrido, salário mais modesto. E a paz para continuar subindo.
 
 Os dois concursos mais importantes que já fiz foram o do CEFET e o do Colégio Militar de Fortaleza. Foram os primeiros degraus. Tudo o mais veio depois.
 
