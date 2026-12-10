@@ -2,7 +2,7 @@
 title: "Por que o Ceará aprova tanto no ITA? Os bastidores de quem passou"
 description: "No ITA 2027, 2 em cada 5 convocados fizeram a prova no Ceará. Formado pelo ITA, conto por dentro como Fortaleza capta o aluno aos 13 anos e banca a bolsa até a aprovação."
 date: 2026-12-10 12:00:00 -0300
-last_modified_at: 2026-12-10 16:00:00 -0300
+last_modified_at: 2026-12-10 17:50:00 -0300
 publico: militar
 image: https://danielmagal-fotos.vercel.app/historia/ita-primeira-farda.jpg
 ---
@@ -79,9 +79,20 @@ Cedo. Logo no primeiro semestre do cursinho eu demonstrei um leve destaque em ma
 
 O sistema funciona de forma **automática**. Quando um professor em Fortaleza vê um aluno de 12, 13 anos se desenvolvendo bem em matemática, a primeira coisa que vem à cabeça dele é ITA. No ensino fundamental, o colégio já comenta. A família já comenta: "esse vai pro ITA".
 
-E os professores são bem relacionados com os coordenadores dos colégios que mais aprovam no ITA e no IME. Hoje eu diria que os principais em Fortaleza são **Ari de Sá, Farias Brito, Master, Christus, 7 de Setembro e Antares**.
+E os professores são bem relacionados com os coordenadores dos colégios que mais aprovam no ITA e no IME.
 
 Quando eu comecei a me destacar, o Rivelino avisou um coordenador do Master: tinha um aluno bom. O Master estava formando a sua primeira turma de 1º ano ITA. A engrenagem começou a girar.
+
+### Quais colégios de Fortaleza mais aprovam no ITA?
+
+Não vou inventar ranking: cada colégio divulga os próprios números do seu jeito, e não existe uma lista oficial por escola. Pela minha vivência e pelo que acompanho até hoje, os principais em Fortaleza são:
+
+- **Ari de Sá**, onde estudei no ano em que passei no ITA;
+- **Farias Brito**, um dos colégios que me ligaram quando eu saí do IME;
+- **Master**, onde fiz o ensino médio e o extensivo com bolsa integral;
+- **Christus**, o colégio do 1º lugar geral do ITA 2027;
+- **7 de Setembro**;
+- **Antares**.
 
 ## Como funciona a bolsa integral das turmas ITA
 
@@ -157,6 +168,14 @@ No fim de 2016, passei no ITA, aos 19 anos. Fechava ali um ciclo: **um menino en
 O que eu vivi não é o limite. No mundo do ITA e das olimpíadas internacionais, em que o Ceará também é referência, já vi colégio dar emprego para os pais do aluno, alugar casa para ele ou pagar uma renda para ele só se preocupar em estudar.
 
 Hoje é comum o colégio ter **estrutura própria para quem vem de outros estados**: apartamentos, casas, refeitório. Por isso, muitos dos "cearenses" do resultado nem nasceram no Ceará. São meninos de outros estados que foram estudar em Fortaleza.
+
+## Cearense é mais inteligente?
+
+Essa pergunta aparece muito no Google: por que os cearenses são tão inteligentes? Eu sou bairrista e adoraria dizer que sim. Mas a verdade é outra: **o cearense não tem sangue diferente.**
+
+O que o Ceará tem é **estrutura**. É tudo o que eu contei aqui: o professor que identifica o menino aos 13 anos, o colégio que banca a bolsa por anos, a turma de elite, o extensivo sem vergonha nenhuma. Coloca um menino talentoso de qualquer estado nessa máquina e ele também vira competidor. Tanto que muitos dos "cearenses" aprovados nem nasceram no Ceará.
+
+Talento existe em todo lugar. O que o Ceará fez foi não deixar ele se perder.
 
 ## O que o Ceará entendeu antes de todo mundo
 
