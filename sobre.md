@@ -5,7 +5,7 @@ permalink: /sobre/
 description: Quem é Daniel Magalhães — ITA, Força Aérea, Tesouro Nacional e Auditor Fiscal no Paraná. A mentalidade de alto rendimento construída ao longo de 15 anos de provas.
 ---
 
-<section class="hero">
+<section class="hero" data-secao="sobre-topo">
   <div class="wrap prose">
     <p class="kicker">Trajetória</p>
     <h1>Sobre</h1>
@@ -13,7 +13,7 @@ description: Quem é Daniel Magalhães — ITA, Força Aérea, Tesouro Nacional 
   </div>
 </section>
 
-<section class="section">
+<section class="section" data-secao="sobre-origem">
   <div class="wrap prose">
     <picture><source srcset="{{ site.fotos_url }}/retrato-bandeira-serio.webp" type="image/webp"><img class="photo" src="{{ site.fotos_url }}/retrato-bandeira-serio.jpg" alt="Daniel Magalhães de farda azul de tenente, braços cruzados, com a bandeira do Brasil ao fundo" width="900" height="1125" loading="eager" style="max-width:22rem;margin:0 0 2rem"></picture>
     <p>Sou Daniel Magalhães.</p>
@@ -22,13 +22,13 @@ description: Quem é Daniel Magalhães — ITA, Força Aérea, Tesouro Nacional 
   </div>
 </section>
 
-<section class="section section-alt">
+<section class="section section-alt" data-secao="sobre-ime-ita">
   <div class="wrap">
     {% include roadmap.html %}
   </div>
 </section>
 
-<section class="section">
+<section class="section" data-secao="sobre-atleta">
   <div class="wrap prose">
     <p class="kicker">De onde eu venho</p>
     <h2>Correios, futsal e um cursinho na periferia</h2>
@@ -38,7 +38,7 @@ description: Quem é Daniel Magalhães — ITA, Força Aérea, Tesouro Nacional 
   </div>
 </section>
 
-<section class="section section-alt">
+<section class="section section-alt" data-secao="sobre-5">
   <div class="wrap prose">
     <p class="kicker">IME, ITA</p>
     <h2>O peso de voltar</h2>
@@ -49,7 +49,7 @@ description: Quem é Daniel Magalhães — ITA, Força Aérea, Tesouro Nacional 
   </div>
 </section>
 
-<section class="section">
+<section class="section" data-secao="sobre-6">
   <div class="wrap prose">
     <p class="kicker">O atleta</p>
     <h2>A mentalidade de alto rendimento</h2>
@@ -66,7 +66,7 @@ description: Quem é Daniel Magalhães — ITA, Força Aérea, Tesouro Nacional 
   </div>
 </section>
 
-<section class="section section-alt">
+<section class="section section-alt" data-secao="sobre-final">
   <div class="wrap prose center">
     <p class="kicker center">Agora</p>
     <p class="tagline center">Compartilho essa mentalidade com quem quer competir em alto nível. Sem vitimismo. Sem narrativa de superação fácil. Com a honestidade de quem já errou o voo, dormiu no aeroporto e mesmo assim voltou a treinar.</p>

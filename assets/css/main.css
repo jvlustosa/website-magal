@@ -1159,3 +1159,52 @@ blockquote {
     max-width: 36rem;
   }
 }
+
+/* Aviso de cookies (LGPD), ligado por assets/js/medicao.js */
+.cookies {
+  position: fixed;
+  left: 16px;
+  right: 16px;
+  bottom: 16px;
+  z-index: 80;
+  max-width: 560px;
+  margin: 0 auto;
+  background: var(--navy);
+  color: #fff;
+  border: 1px solid rgba(212, 166, 74, 0.5);
+  border-radius: 12px;
+  padding: 16px 18px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.35);
+  font-size: 14px;
+  line-height: 1.5;
+}
+.cookies[hidden] {
+  display: none;
+}
+.cookies p {
+  margin: 0;
+}
+.cookies a {
+  color: var(--gold);
+}
+.cookies-acts {
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+  flex-wrap: wrap;
+}
+.cookies button {
+  font: inherit;
+  font-weight: 600;
+  border-radius: 8px;
+  padding: 9px 16px;
+  cursor: pointer;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  background: transparent;
+  color: #fff;
+}
+.cookies button.ok {
+  background: var(--gold);
+  border-color: var(--gold);
+  color: var(--navy);
+}

@@ -7,7 +7,7 @@ permalink: /contato/
 description: Fale com Daniel Magalhães pelo WhatsApp. Para quem está se formando sem saber para onde ir ou trabalha e quer mudar de carreira por meio de concurso público.
 ---
 
-<p class="cta-row">
+<p class="cta-row" data-secao="contato">
   {% include cta-whatsapp.html publico="universitario" label="Estou me formando" %}
   {% include cta-whatsapp.html publico="transicao" label="Trabalho e quero mudar de carreira" %}
 </p>

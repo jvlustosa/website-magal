@@ -11,8 +11,14 @@
       <a href="{{ '/sobre/' | relative_url }}">Sobre</a>
       <a href="{{ '/escritos/' | relative_url }}">Escritos</a>
       <a href="{{ site.discursivas }}" rel="noopener">Curso de Discursivas</a>
+      <a href="{{ '/privacidade/' | relative_url }}">Privacidade</a>
     </nav>
     <p class="footer-copy">© {{ site.time | date: '%Y' }} Daniel Magalhães</p>
   </div>
 </footer>
-<script src="{{ '/assets/js/nav.js' | relative_url }}" defer></script>
+<div class="cookies" id="cookies" role="dialog" aria-label="Aviso de cookies" hidden>
+  <p>Uso cookies para entender como o site é usado. Você escolhe. <a href="{{ '/privacidade/' | relative_url }}">Saiba mais</a></p>
+  <div class="cookies-acts"><button type="button" class="ok" data-consent="sim">Aceitar</button><button type="button" data-consent="nao">Só o essencial</button></div>
+</div>
+<script src="{{ '/assets/js/nav.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
+<script src="{{ '/assets/js/medicao.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>

@@ -11,7 +11,8 @@
 {% if page.layout == 'home' %}
 <link rel="preload" href="{{ site.fotos_url }}/hero-ita-palco.webp" as="image" type="image/webp" fetchpriority="high">
 {% endif %}
-<link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+<script>window.MEDICAO = {{ site.medicao | jsonify }};</script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",

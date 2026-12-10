@@ -23,6 +23,14 @@ instagram_handle: "@daniel.magal"
 fotos_url: https://danielmagal-fotos.vercel.app
 discursivas: https://magalconcursos.com.br/?utm_source=danielmagal&utm_medium=site&utm_campaign=site-pessoal
 
+# Medicao (GA4, Clarity, Pixel da Meta, GTM). Vazio = ferramenta desligada.
+# O carregamento e os eventos ficam em assets/js/medicao.js; documentacao em docs/medicao.md.
+medicao:
+  ga4: "G-W68RCBQQLF"
+  clarity: "zqxjwedo1p"
+  metaPixel: ""
+  gtm: ""
+
 # WhatsApp: numero no formato 55 + DDD + numero. Mensagens prontas por publico.
 whatsapp:
   numero: "5512981488208"
@@ -79,6 +87,7 @@ exclude:
   - node_modules
   - .ruby-version
   - .gitignore
+  - docs
 
 include:
   - _redirects

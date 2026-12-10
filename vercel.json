@@ -6,8 +6,16 @@
   "trailingSlash": true,
   "cleanUrls": true,
   "redirects": [
-    { "source": "/mentoria", "destination": "/", "permanent": true },
-    { "source": "/mentoria/", "destination": "/", "permanent": true },
+    {
+      "source": "/mentoria",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/mentoria/",
+      "destination": "/",
+      "permanent": true
+    },
     {
       "source": "/discursivas",
       "destination": "https://magalconcursos.com.br/?utm_source=danielmagal&utm_medium=redirect&utm_campaign=site-pessoal",
@@ -17,14 +25,120 @@
       "source": "/discursivas/",
       "destination": "https://magalconcursos.com.br/?utm_source=danielmagal&utm_medium=redirect&utm_campaign=site-pessoal",
       "permanent": true
+    },
+    {
+      "source": "/ig",
+      "destination": "/?utm_source=instagram&utm_medium=bio&utm_campaign=captacao",
+      "permanent": false
+    },
+    {
+      "source": "/ig/",
+      "destination": "/?utm_source=instagram&utm_medium=bio&utm_campaign=captacao",
+      "permanent": false
+    },
+    {
+      "source": "/story",
+      "destination": "/?utm_source=instagram&utm_medium=story&utm_campaign=captacao",
+      "permanent": false
+    },
+    {
+      "source": "/story/",
+      "destination": "/?utm_source=instagram&utm_medium=story&utm_campaign=captacao",
+      "permanent": false
+    },
+    {
+      "source": "/reels",
+      "destination": "/?utm_source=instagram&utm_medium=reels&utm_campaign=captacao",
+      "permanent": false
+    },
+    {
+      "source": "/reels/",
+      "destination": "/?utm_source=instagram&utm_medium=reels&utm_campaign=captacao",
+      "permanent": false
+    },
+    {
+      "source": "/linkedin",
+      "destination": "/?utm_source=linkedin&utm_medium=post&utm_campaign=captacao",
+      "permanent": false
+    },
+    {
+      "source": "/linkedin/",
+      "destination": "/?utm_source=linkedin&utm_medium=post&utm_campaign=captacao",
+      "permanent": false
+    },
+    {
+      "source": "/in",
+      "destination": "/?utm_source=linkedin&utm_medium=perfil&utm_campaign=captacao",
+      "permanent": false
+    },
+    {
+      "source": "/in/",
+      "destination": "/?utm_source=linkedin&utm_medium=perfil&utm_campaign=captacao",
+      "permanent": false
+    },
+    {
+      "source": "/yt",
+      "destination": "/?utm_source=youtube&utm_medium=descricao&utm_campaign=captacao",
+      "permanent": false
+    },
+    {
+      "source": "/yt/",
+      "destination": "/?utm_source=youtube&utm_medium=descricao&utm_campaign=captacao",
+      "permanent": false
+    },
+    {
+      "source": "/live",
+      "destination": "/?utm_source=youtube&utm_medium=live&utm_campaign=captacao",
+      "permanent": false
+    },
+    {
+      "source": "/live/",
+      "destination": "/?utm_source=youtube&utm_medium=live&utm_campaign=captacao",
+      "permanent": false
+    },
+    {
+      "source": "/substack",
+      "destination": "/?utm_source=substack&utm_medium=newsletter&utm_campaign=captacao",
+      "permanent": false
+    },
+    {
+      "source": "/substack/",
+      "destination": "/?utm_source=substack&utm_medium=newsletter&utm_campaign=captacao",
+      "permanent": false
+    },
+    {
+      "source": "/wpp",
+      "destination": "/?utm_source=whatsapp&utm_medium=grupo&utm_campaign=captacao",
+      "permanent": false
+    },
+    {
+      "source": "/wpp/",
+      "destination": "/?utm_source=whatsapp&utm_medium=grupo&utm_campaign=captacao",
+      "permanent": false
+    },
+    {
+      "source": "/email",
+      "destination": "/?utm_source=email&utm_medium=lista&utm_campaign=captacao",
+      "permanent": false
+    },
+    {
+      "source": "/email/",
+      "destination": "/?utm_source=email&utm_medium=lista&utm_campaign=captacao",
+      "permanent": false
     }
   ],
   "headers": [
     {
       "source": "/(.*)",
       "headers": [
-        { "key": "X-Content-Type-Options", "value": "nosniff" },
-        { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
         {
           "key": "Referrer-Policy",
           "value": "strict-origin-when-cross-origin"
@@ -51,8 +165,14 @@
     {
       "source": "/sitemap.xml",
       "headers": [
-        { "key": "Cache-Control", "value": "public, max-age=3600" },
-        { "key": "Content-Type", "value": "application/xml; charset=utf-8" }
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=3600"
+        },
+        {
+          "key": "Content-Type",
+          "value": "application/xml; charset=utf-8"
+        }
       ]
     }
   ]
