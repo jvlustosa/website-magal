@@ -9,3 +9,10 @@ vendor/
 # Intermediate image sources (kept local, not versioned)
 *-src.png
 *-src.jpg
+
+# Fotos pessoais do Daniel: nunca versionar (repo publico). Ficam fora do git em Projetos/danielmagal-fotos.
+assets/img/fotos/
+assets/img/og.png
+*.jpg
+*.jpeg
+*.webp

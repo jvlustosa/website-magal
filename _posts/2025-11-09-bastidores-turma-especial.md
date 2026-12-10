@@ -2,8 +2,6 @@
 title: "Os bastidores de uma turma especial ITA/IME em Fortaleza"
 description: Competição, privilégios e vaidades. Em qualquer ambiente de alto nível, esse tripé estará presente.
 date: 2025-11-09
-image: /assets/img/turma.webp
-image_alt: Turma especial ITA/IME
 substack: https://danielmagal.substack.com/p/os-bastidores-de-uma-turma-especial
 ---
 

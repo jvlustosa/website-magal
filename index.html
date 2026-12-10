@@ -1,93 +1,261 @@
 ---
 layout: home
-title: Mentoria para Concursos Públicos
-description: Auditor Fiscal no Paraná, formado pelo ITA. Resultado, personalidade e presença digital — a jornada de Daniel Magal em primeira pessoa.
+title: Me formei no ITA e o concurso público foi a minha virada
+description: Está se formando sem saber para onde ir, ou trabalha e não está feliz com a carreira? Da periferia de Fortaleza ao ITA, à Força Aérea e a Auditor Fiscal, a minha vida mudou por meio de provas. Me chama no WhatsApp.
 permalink: /
 ---
 <section class="hero">
-  <div class="wrap hero-split">
+  <div class="wrap hero-grid">
     <div class="hero-copy">
-      <p class="hero-sub">Auditor Fiscal · Paraná · ITA</p>
-      <h1 class="hero-name">Daniel Magal</h1>
-      <p class="hero-line">Aos 13 eu fazia prova. Aos 18 voltei do IME. Aos 28 tomei posse. Entre um ponto e outro, eu vivi — e escrevo isso em público.</p>
+      <p class="eyebrow">Auditor Fiscal · SEFAZ-PR · Engenheiro pelo ITA</p>
+      <h1 class="hero-title">Me formei no ITA e, mesmo assim, não estava onde queria. <em>O concurso público foi a minha virada.</em></h1>
+      <p class="hero-lead">Se você está se formando sem saber para onde ir, ou já trabalha e se sente preso na carreira, eu já estive aí. Da periferia de Fortaleza a Auditor Fiscal, a minha vida mudou prova por prova.</p>
       <div class="hero-actions">
-        {% include cta-substack.html %}
-        <a class="btn btn-ghost" href="{{ '/mentoria/' | relative_url }}">Conhecer a mentoria</a>
+        {% include cta-whatsapp.html label="Conversar no WhatsApp" %}
+        <a class="btn btn-line" href="#historia">Ver a história em fotos</a>
       </div>
     </div>
-    <div class="hero-portrait">
-      <img
-        src="{{ '/assets/img/ita-formatura.webp' | relative_url }}"
-        width="1200"
-        height="1200"
-        alt="Daniel Magalhães na formatura do ITA"
-        fetchpriority="high"
-        decoding="async">
+    <figure class="hero-photo">
+      <picture>
+        <source srcset="{{ site.fotos_url }}/hero-ita-palco.webp" type="image/webp">
+        <img src="{{ site.fotos_url }}/hero-ita-palco.jpg" width="1200" height="1500" alt="Daniel Magalhães de farda branca, com a mão no peito e o diploma, no palco da formatura, com o brasão do ITA ao fundo" fetchpriority="high" decoding="async">
+      </picture>
+      <figcaption>Formatura no ITA, dezembro de 2021</figcaption>
+    </figure>
+  </div>
+  <div class="wrap">
+    <ul class="stats" aria-label="A trajetória em números">
+      <li><strong>13 anos</strong><span>a idade da minha primeira prova</span></li>
+      <li><strong>1º lugar</strong><span>no CEFET, o primeiro grande resultado</span></li>
+      <li><strong>6 anos</strong><span>de estudo até passar no ITA</span></li>
+      <li><strong>4 em 4</strong><span>aprovações em quatro anos de concurso</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="section" id="comecar">
+  <div class="wrap">
+    <p class="kicker">Onde você está hoje?</p>
+    <h2 class="section-title">Eu já estive nos dois lugares.</h2>
+    <div class="paths">
+      <article class="path">
+        <picture class="path-photo"><source srcset="{{ site.fotos_url }}/formatura-amigos.webp" type="image/webp"><img src="{{ site.fotos_url }}/formatura-amigos.jpg" width="900" height="600" alt="Daniel com quatro amigos de farda na formatura do ITA, em frente a um avião" loading="lazy" decoding="async"></picture>
+        <p class="path-tag">Estou me formando</p>
+        <h3>Federais, USP, Unicamp, ITA, IME, EFOMM, Escola Naval e academias militares.</h3>
+        <p>Você passou anos provando que aguenta prova difícil. Agora vem a pergunta que quase ninguém responde direito: e depois da formatura?</p>
+        <p>Eu me formei no ITA e saí tenente da Força Aérea. Só depois de formado descobri que o meu caminho era o concurso público. Você pode descobrir isso antes.</p>
+        {% include cta-whatsapp.html publico="universitario" label="Estou me formando" %}
+      </article>
+      <article class="path">
+        <picture class="path-photo"><source srcset="{{ site.fotos_url }}/fab-aviao-camuflado.webp" type="image/webp"><img src="{{ site.fotos_url }}/fab-aviao-camuflado.jpg" width="900" height="600" alt="Daniel de camuflado da Força Aérea, sério, sentado dentro de um avião militar de transporte" loading="lazy" decoding="async"></picture>
+        <p class="path-tag">Trabalho e não estou feliz</p>
+        <h3>Emprego, contas e a sensação de estar no lugar errado.</h3>
+        <p>Eu era tenente engenheiro: farda, estabilidade, salário de cerca de R$ 8 mil, hierarquia rígida e 10 horas de expediente. Não era a vida que eu queria.</p>
+        <p>Estudei para auditor sem largar o emprego. Dá para começar com a vida que você tem hoje.</p>
+        {% include cta-whatsapp.html publico="transicao" label="Quero mudar de carreira" %}
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section section-dark" id="historia">
+  <div class="wrap story">
+    <div class="story-head">
+      <p class="kicker">A história em fotos</p>
+      <h2 class="section-title">Comecei lá embaixo. Subi prova por prova.</h2>
+      <p class="section-lead">Não é história de gênio. É de um menino da periferia que descobriu na prova um jeito de mudar de vida, reprovou no meio de quase todas e não parou mais.</p>
+    </div>
+    <ol class="timeline">
+      <li class="tl-chapter"><span>Capítulo 1 · Fortaleza</span></li>
+      <li>
+        <span class="tl-when">Até os 13 anos</span>
+        <h3>Periferia de Fortaleza</h3>
+        <p>Cresci no bairro Presidente Kennedy. Meu pai é dos Correios, minha mãe sempre foi muita correria. Eu não ligava para estudo: tinha certeza de que ia ser jogador de futsal.</p>
+      </li>
+      <li>
+        <span class="tl-when">2011 · 13 anos</span>
+        <h3>O cursinho de R$ 120</h3>
+        <p>Meus pais me matricularam num cursinho nos fundos de uma casa, das 18h às 22h. Lá conheci o professor Rivelino, o meu primeiro mentor. Ele me disse: esquece o CEFET, a gente vai mirar no Colégio Militar.</p>
+      </li>
+      <li>
+        <span class="tl-when">Fim de 2011</span>
+        <h3>O primeiro grande resultado</h3>
+        <p>1º lugar no CEFET, em Eletrotécnica, e aprovado no Colégio Militar de Fortaleza. Ainda ganhei uma bolsa de 100% na primeira turma ITA/IME do Colégio Master.</p>
+        <div class="tl-photos">
+          {% include tl-foto.html src="fortaleza-faixa-cursinho" alt="Faixa do cursinho de bairro com os alunos aprovados no IFCE e no Colégio Militar" cap="A faixa do cursinho com os aprovados no IFCE e no Colégio Militar" %}
+          {% include tl-foto.html src="fortaleza-adolescente" alt="Daniel adolescente, sorrindo, de óculos, em Fortaleza" cap="Fortaleza, antes do ITA" %}
+        </div>
+      </li>
+      <li class="tl-chapter"><span>Capítulo 2 · ITA e IME</span></li>
+      <li class="tl-fail">
+        <span class="tl-when">2012 a 2015</span>
+        <h3>O pior da turma, e duas reprovações no ITA</h3>
+        <p>Entrei numa turma de olímpicos e fui o pior dela no primeiro ano. Melhorei, oscilei e fui reprovado no ITA em 2014 e em 2015. Plantei oscilação, colhi oscilação.</p>
+      </li>
+      <li class="tl-fail">
+        <span class="tl-when">2016</span>
+        <h3>Entrei no IME. E voltei.</h3>
+        <p>Convocado na terceira chamada, peguei o primeiro avião da minha vida. Aguentei três meses e voltei para casa aos 18 anos, sob desconfiança. Não foi estratégia. Eu não aguentava mais.</p>
+      </li>
+      <li>
+        <span class="tl-when">Dezembro de 2016</span>
+        <h3>Aprovado no ITA, aos 19</h3>
+        <p>Troquei pensamento por movimento e passei no fim daquele mesmo ano. Seis anos depois de começar a sonhar com o ITA.</p>
+        <div class="tl-photos">
+          {% include tl-foto.html src="ita-primeira-farda" alt="Daniel no primeiro dia de farda no ITA, com quepe" cap="Primeiro dia de farda, fevereiro de 2017" %}
+          {% include tl-foto.html src="ita-instrucao-tiro" alt="Daniel de camuflado segurando um alvo de tiro" cap="Instrução de tiro na adaptação" %}
+          {% include tl-foto.html src="ita-calouros" alt="Selfie de Daniel com a turma de calouros do ITA" cap="Com a turma de calouros" %}
+        </div>
+      </li>
+      <li>
+        <span class="tl-when">2017 a 2021</span>
+        <h3>Cinco anos de ITA</h3>
+        <p>Engenharia em São José dos Campos e presidente da Atlética. Não era só estudo: era time, evento, festa e responsabilidade.</p>
+        <div class="tl-photos">
+          {% include tl-foto.html src="ita-discurso-atletica" alt="Daniel discursando ao microfone, com o agasalho do ITA, num púlpito com o brasão do instituto" cap="No palanque, de agasalho do ITA" %}
+          {% include tl-foto.html src="ita-7-de-setembro" alt="Daniel de farda azul e quepe no 7 de Setembro" cap="7 de Setembro de 2019" %}
+          {% include tl-foto.html src="ita-atletica-trofeus" alt="Daniel com a camisa polo da Atlética do ITA na sala de troféus" cap="Na sala de troféus da Atlética" %}
+        </div>
+      </li>
+      <li>
+        <span class="tl-when">Dezembro de 2021</span>
+        <h3>A formatura</h3>
+        <p>Engenheiro pelo ITA, Magna Cum Laude, e 1º tenente engenheiro da Força Aérea. O menino do cursinho de R$ 120 subiu no palco.</p>
+        <div class="tl-photos">
+          {% include tl-foto.html src="formatura-retrato" alt="Daniel sorrindo, de farda branca, com o brasão do ITA ao fundo" cap="De farda branca, no dia da colação" %}
+          {% include tl-foto.html src="formatura-diploma" alt="Daniel de farda branca recebendo o diploma do ITA" cap="O diploma na mão" %}
+          {% include tl-foto.html src="formatura-punho" alt="Daniel de farda branca com o punho erguido no palco da formatura" cap="Punho erguido" %}
+        </div>
+      </li>
+      <li class="tl-chapter"><span>Capítulo 3 · Concursos de auditor</span></li>
+      <li>
+        <span class="tl-when">2022</span>
+        <h3>Voltar a competir, trabalhando</h3>
+        <p>Salário de tenente de cerca de R$ 8 mil, hierarquia rígida, 10 horas de expediente. Decidi mudar de vida por meio de prova, mais uma vez. Em novembro entrei na mentoria do Prof. Rafael Barbosa, o Método 4.2. Ali a chave virou.</p>
+        <div class="tl-photos">
+          {% include tl-foto.html src="tenente-2022" alt="Daniel de farda azul-clara da Força Aérea, sério" cap="Tenente da Força Aérea, março de 2022" %}
+          {% include tl-foto.html src="camuflado-2025" alt="Daniel de camuflado e boné da Força Aérea, sério" cap="De camuflado, ainda na Força Aérea" %}
+        </div>
+      </li>
+      <li class="tl-fail">
+        <span class="tl-when">2023</span>
+        <h3>As quedas</h3>
+        <p>SEFAZ Minas Gerais: não consegui nem terminar a prova. ISS São Paulo: 153º na objetiva e cortado na discursiva por 2,5 pontos. Na segunda-feira seguinte, eu já estava estudando.</p>
+      </li>
+      <li>
+        <span class="tl-when">2024 e 2025</span>
+        <h3>As aprovações</h3>
+        <p>6º lugar no ISS São José dos Campos, 7º no Tesouro Nacional (área contábil) e aprovado na SEFAZ do Paraná.</p>
+        <div class="tl-photos">
+          {% include tl-foto.html src="plano-de-estudos" alt="Daniel segurando o plano de estudos escrito à mão" cap="O plano de estudos na mão, 2025" %}
+          {% include tl-foto.html src="auditor-no-trabalho" alt="Daniel no escritório, sentado em frente ao computador" cap="No trabalho, 2025" %}
+        </div>
+      </li>
+      <li class="tl-now">
+        <span class="tl-when">Hoje</span>
+        <h3>Auditor Fiscal no Paraná</h3>
+        <p>Tomei posse na SEFAZ-PR em janeiro de 2026. E voltei a competir: 71º lugar no resultado final da SEFAZ do Ceará, o meu estado. Hoje eu ajudo quem está onde eu estive a encontrar o próprio caminho.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="section section-alt" id="mapa">
+  <div class="wrap">
+    <p class="kicker">O que eu queria ter ouvido antes</p>
+    <h2 class="section-title">O mapa dos concursos que eu não tinha quando me formei.</h2>
+    <p class="section-lead">Eu só fui montar esse mapa depois de formado, já de farda. É sobre isso que eu converso com quem me chama no WhatsApp.</p>
+    <div class="map-grid">
+      <article class="map-item">
+        <span class="map-num">1</span>
+        <h3>Quais carreiras combinam com você</h3>
+        <p>Quase toda formação abre portas no serviço público. Eu sou engenheiro e virei auditor fiscal.</p>
+      </article>
+      <article class="map-item">
+        <span class="map-num">2</span>
+        <h3>Quais áreas e oportunidades existem</h3>
+        <p>Fiscal, controle, tribunais, bancos, agências: cada área tem um tipo de prova e um tipo de rotina.</p>
+      </article>
+      <article class="map-item">
+        <span class="map-num">3</span>
+        <h3>Como se estuda de verdade</h3>
+        <p>Quais materiais usar, como montar a rotina e o que deixar de lado no começo.</p>
+      </article>
+      <article class="map-item">
+        <span class="map-num">4</span>
+        <h3>Como estudar trabalhando</h3>
+        <p>Eu estudei com expediente de 10 horas. O que decide é constância, não intensidade.</p>
+      </article>
     </div>
   </div>
 </section>
 
 <section class="section">
   <div class="wrap">
-    <p class="kicker">Resultado</p>
-    <h2>Aprovações</h2>
-    <p class="section-lead">Não é narrativa de herói. É o rastro de quem competiu de novo depois de falhar.</p>
-    {% include roadmap.html %}
-  </div>
-</section>
-
-<section class="section section-alt">
-  <div class="wrap grid-2">
-    <div>
-      <p class="kicker">Personalidade</p>
-      <h2>Atleta dos concursos. Sem romance.</h2>
-      <p>Não nasci com essa mentalidade. Fui construindo, com disciplina comparável à de um atleta de alto rendimento.</p>
-      <p>Entrei no IME. Voltei. Ouvi que se eu não passasse no ITA, acabou. Apaguei isso. Troquei pensamento por movimento.</p>
-      <div class="rule-box"><b>Método no lugar de milagre.</b> Rotina no lugar de motivação.</div>
-      <p><a href="{{ '/sobre/' | relative_url }}">A história completa →</a></p>
-    </div>
-    <img class="photo" src="{{ '/assets/img/daniel.webp' | relative_url }}" alt="Daniel Magalhães" width="900" height="1200" loading="lazy" decoding="async">
-  </div>
-</section>
-
-<section class="section">
-  <div class="wrap" style="max-width:40rem">
-    <p class="kicker">Novo</p>
-    <h2>Entendendo o Jogo das Discursivas</h2>
-    <p class="lead" style="max-width:56ch">Não é uma tese sobre como escrever. É a minha caminhada nos concursos fiscais e de controle, prova por prova: os erros, os acertos, e como isso virou método.</p>
-    <div class="rule-box"><b>O curso inteiro nasce de provas reais:</b> as minhas, com nota e espelho de correção verdadeiros, inclusive as que me reprovaram.</div>
-    <p class="cta-row"><a class="btn btn-gold" href="{{ '/discursivas/' | relative_url }}">Conhecer o curso</a></p>
-  </div>
-</section>
-
-<section class="section section-alt">
-  <div class="wrap grid-2 grid-2-rev">
-    <img class="photo photo-wide" src="{{ '/assets/img/presenca.webp' | relative_url }}" alt="Escrita noturna, presença digital" width="1600" height="900" loading="lazy" decoding="async">
-    <div>
-      <p class="kicker">Presença digital</p>
-      <h2>A conversa contínua está no Substack.</h2>
-      <p>Não vendo curso milagroso. Escrevo capítulos. ITA, IME, SEFAZ, o peso de voltar.</p>
-      <p>Se o tom fizer sentido, assine. É o melhor jeito de saber se essa conversa é para você.</p>
-      <p class="cta-row">{% include cta-substack.html %}</p>
+    <p class="kicker">O que as provas me ensinaram</p>
+    <h2 class="section-title">Três coisas que valem para qualquer prova.</h2>
+    <div class="lessons">
+      <article class="lesson">
+        <p class="lesson-quote">Constância vence intensidade.</p>
+        <p>Comecei duas vezes o ano no topo dos simulados e caí no meio do caminho. Anos depois, na SEFAZ-CE, foram 4,5 horas líquidas por dia, em três blocos, com trabalho de tempo integral. O jogo é de constância.</p>
+      </article>
+      <article class="lesson">
+        <p class="lesson-quote">Bons mentores mudam destinos.</p>
+        <p>Do professor Rivelino, no cursinho de bairro, ao Rafael Barbosa, no Método 4.2: toda virada minha teve alguém que enxergava o que eu ainda não enxergava.</p>
+      </article>
+      <article class="lesson">
+        <p class="lesson-quote">Uma aprovação apaga todas as reprovações.</p>
+        <p>Reprovei no ITA duas vezes antes de passar. Não terminei a prova de Minas e fui cortado em São Paulo antes das aprovações de auditor. A reprovação faz parte do caminho, não é o fim dele.</p>
+      </article>
     </div>
   </div>
 </section>
 
+<section class="section section-alt">
+  <div class="wrap quote-band">
+    <figure class="quote-photo">
+      <picture><source srcset="{{ site.fotos_url }}/close-farda-branca.webp" type="image/webp"><img src="{{ site.fotos_url }}/close-farda-branca.jpg" width="900" height="1125" alt="Daniel sorrindo, de farda branca, na formatura do ITA" loading="lazy" decoding="async"></picture>
+    </figure>
+    <div class="quote-text">
+      <blockquote>
+        <p>“Comecei a fazer provas aos 13 anos. Fui nomeado Auditor Fiscal aos 28.”</p>
+        <cite>Num capítulo da minha história no Substack</cite>
+      </blockquote>
+      <p>Entre um ponto e outro teve cursinho de bairro, Colégio Militar, turma ITA/IME, IME, ITA, Força Aérea e concursos de auditor. Cada fase com a sua prova, e quase todas com uma reprovação antes.</p>
+      <p>Se você está no meio de uma dessas fases, a gente pode conversar.</p>
+      <p><a class="link-arrow" href="{{ '/sobre/' | relative_url }}">A história completa</a></p>
+    </div>
+  </div>
+</section>
+
+{% if site.posts.size > 0 %}
 <section class="section">
   <div class="wrap">
     <p class="kicker">Escritos</p>
-    <h2>Capítulos da jornada</h2>
+    <h2 class="section-title">Capítulos da jornada</h2>
     <div class="cards">
       {% for post in site.posts limit: 3 %}
       <a class="card" href="{{ post.url | relative_url }}">
-        {% if post.image %}<img src="{{ post.image | relative_url }}" alt="" width="800" height="450" loading="lazy">{% endif %}
-        <div class="card-body">
-          <h3>{{ post.title }}</h3>
-          <p>{{ post.description }}</p>
-        </div>
+        <span class="card-date">{{ post.date | date: '%m/%Y' }}</span>
+        <h3>{{ post.title }}</h3>
+        <p>{{ post.description }}</p>
       </a>
       {% endfor %}
     </div>
-    <p class="cta-row"><a class="btn btn-ghost" href="{{ '/escritos/' | relative_url }}">Ver todos os escritos</a></p>
+    <p class="cta-row"><a class="link-arrow" href="{{ '/escritos/' | relative_url }}">Todos os escritos</a></p>
+  </div>
+</section>
+{% endif %}
+
+<section class="section section-dark final-cta">
+  <div class="wrap center">
+    <p class="kicker">Próximo passo</p>
+    <h2 class="section-title">Me conta onde você está hoje.</h2>
+    <p class="section-lead">Escolha a sua mensagem e me chame no WhatsApp. Quem responde sou eu.</p>
+    <div class="cta-row center-row">
+      {% include cta-whatsapp.html publico="universitario" label="Estou me formando" %}
+      {% include cta-whatsapp.html publico="transicao" label="Trabalho e quero mudar de carreira" %}
+    </div>
+    <p class="small">Prefere acompanhar antes? <a href="{{ site.instagram }}" rel="noopener">Instagram {{ site.instagram_handle }}</a> · <a href="{{ site.substack_subscribe }}" rel="noopener">Substack</a></p>
   </div>
 </section>

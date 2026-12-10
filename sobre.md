@@ -15,7 +15,7 @@ description: Quem é Daniel Magalhães — ITA, Força Aérea, Tesouro Nacional 
 
 <section class="section">
   <div class="wrap prose">
-    <img class="photo" src="{{ '/assets/img/daniel.webp' | relative_url }}" alt="Daniel Magalhães" width="720" height="900" loading="eager" style="max-width:22rem;margin:0 0 2rem">
+    <picture><source srcset="{{ site.fotos_url }}/retrato-bandeira-serio.webp" type="image/webp"><img class="photo" src="{{ site.fotos_url }}/retrato-bandeira-serio.jpg" alt="Daniel Magalhães de farda azul de tenente, braços cruzados, com a bandeira do Brasil ao fundo" width="900" height="1125" loading="eager" style="max-width:22rem;margin:0 0 2rem"></picture>
     <p>Sou Daniel Magalhães.</p>
     <p>Hoje sou Auditor Fiscal no Paraná. Já fui Auditor Federal de Finanças e Controle da Secretaria do Tesouro Nacional. Antes disso, tenente da Força Aérea, engenheiro formado pelo Instituto Tecnológico de Aeronáutica.</p>
     <p>Minha prosperidade veio após anos de provas, falhas e recomeços.</p>
@@ -71,8 +71,8 @@ description: Quem é Daniel Magalhães — ITA, Força Aérea, Tesouro Nacional 
     <p class="kicker center">Agora</p>
     <p class="tagline center">Compartilho essa mentalidade com quem quer competir em alto nível. Sem vitimismo. Sem narrativa de superação fácil. Com a honestidade de quem já errou o voo, dormiu no aeroporto e mesmo assim voltou a treinar.</p>
     <p class="cta-row center" style="justify-content:center">
-      {% include cta-substack.html %}
-      <a class="btn btn-ghost" href="{{ '/mentoria/' | relative_url }}">Conhecer a mentoria</a>
+      {% include cta-substack.html label="Ler no Substack" %}
+      {% include cta-whatsapp.html %}
     </p>
   </div>
 </section>

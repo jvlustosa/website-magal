@@ -2,8 +2,6 @@
 title: "Por que desisti do IME — e como isso me deu uma confiança inabalável"
 description: "Começo com um plot twist: tive muito mais sorte que juízo."
 date: 2025-11-23
-image: /assets/img/daniel.webp
-image_alt: Daniel Magalhães
 substack: https://danielmagal.substack.com/p/por-que-desisti-do-ime-e-como-isso
 ---
 

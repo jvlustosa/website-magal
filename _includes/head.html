@@ -1,19 +1,15 @@
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 {% seo %}
-<meta name="theme-color" content="#FFFFFF">
+<meta name="theme-color" content="#0d1524">
 <meta name="robots" content="{% if page.sitemap == false %}noindex, nofollow{% else %}index, follow, max-image-preview:large{% endif %}">
 <link rel="alternate" type="application/atom+xml" title="{{ site.title }}" href="{{ '/feed.xml' | absolute_url }}">
 <link rel="icon" href="{{ '/assets/img/favicon.svg' | relative_url }}" type="image/svg+xml">
-<link rel="preload" href="{{ '/assets/fonts/cinzel-700.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="{{ '/assets/fonts/montserrat-500.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
-{% if page.layout == 'home' %}
-<link rel="preload" href="{{ '/assets/img/ita-formatura.webp' | relative_url }}" as="image" type="image/webp" fetchpriority="high">
-{% endif %}
-{% if page.hand_font %}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+{% if page.layout == 'home' %}
+<link rel="preload" href="{{ site.fotos_url }}/hero-ita-palco.webp" as="image" type="image/webp" fetchpriority="high">
 {% endif %}
 <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
 <script type="application/ld+json">
@@ -23,10 +19,10 @@
   "name": "Daniel Magalhães",
   "alternateName": "Daniel Magal",
   "url": "{{ site.url }}{{ site.baseurl }}/",
-  "image": "{{ '/assets/img/daniel.jpg' | absolute_url }}",
-  "jobTitle": "Auditor Fiscal no Paraná",
+  "image": "{{ site.fotos_url }}/hero-ita-palco.jpg",
+  "jobTitle": "Auditor Fiscal da Receita Estadual do Paraná",
   "description": "{{ site.description | strip }}",
-  "sameAs": ["https://danielmagal.substack.com/"],
+  "sameAs": ["https://danielmagal.substack.com/", "{{ site.instagram }}"],
   "alumniOf": {
     "@type": "CollegeOrUniversity",
     "name": "Instituto Tecnológico de Aeronáutica",

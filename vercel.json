@@ -5,6 +5,20 @@
   "framework": "jekyll",
   "trailingSlash": true,
   "cleanUrls": true,
+  "redirects": [
+    { "source": "/mentoria", "destination": "/", "permanent": true },
+    { "source": "/mentoria/", "destination": "/", "permanent": true },
+    {
+      "source": "/discursivas",
+      "destination": "https://magalconcursos.com.br/?utm_source=danielmagal&utm_medium=redirect&utm_campaign=site-pessoal",
+      "permanent": true
+    },
+    {
+      "source": "/discursivas/",
+      "destination": "https://magalconcursos.com.br/?utm_source=danielmagal&utm_medium=redirect&utm_campaign=site-pessoal",
+      "permanent": true
+    }
+  ],
   "headers": [
     {
       "source": "/(.*)",

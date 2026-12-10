@@ -1,0 +1,4 @@
+<a class="btn btn-wa{% if include.class %} {{ include.class }}{% endif %}" href="{% include wa-link.html publico=include.publico %}" target="_blank" rel="noopener" data-publico="{{ include.publico | default: 'geral' }}">
+  {% include icon-whatsapp.html %}
+  <span>{{ include.label | default: "Falar comigo no WhatsApp" }}</span>
+</a>

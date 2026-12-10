@@ -2,8 +2,6 @@
 title: "SEFAZ Ceará: a estratégia que fez um ex-concurseiro voltar a ser competitivo"
 description: Como retomei os estudos depois de quase um ano parado e me preparei para competir novamente em alto nível.
 date: 2026-08-22
-image: /assets/img/sefaz.webp
-image_alt: Preparação para a SEFAZ Ceará
 substack: https://danielmagal.substack.com/p/sefaz-ceara-a-estrategia-que-fez
 ---
 

@@ -7,16 +7,11 @@ layout: default
     <h1 itemprop="headline">{{ page.title }}</h1>
     {% if page.description %}<p class="lead">{{ page.description }}</p>{% endif %}
   </header>
-  {% if page.image and page.image != '/assets/img/og.jpg' %}
-  <figure class="post-hero">
-    <img src="{{ page.image | relative_url }}" alt="{{ page.image_alt | default: page.title }}" width="1200" height="675" loading="eager">
-  </figure>
-  {% endif %}
   <div itemprop="articleBody">
     {{ content }}
   </div>
   <p class="cta-row">
-    {% include cta-substack.html %}
+    {% include cta-whatsapp.html %}
     {% if page.substack %}
     <a class="btn btn-ghost" href="{{ page.substack }}" rel="noopener">Ler o capítulo completo</a>
     {% endif %}
@@ -32,6 +27,6 @@ layout: default
   "author": { "@type": "Person", "name": "Daniel Magalhães" },
   "publisher": { "@type": "Person", "name": "Daniel Magalhães" },
   "mainEntityOfPage": "{{ page.url | absolute_url }}",
-  "image": "{{ page.image | default: '/assets/img/og.jpg' | absolute_url }}"
+  "image": "{% if page.image contains '://' %}{{ page.image }}{% else %}{{ page.image | default: site.fotos_url | append: '/og.png' }}{% endif %}"
 }
 </script>

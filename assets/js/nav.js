@@ -21,3 +21,13 @@
     if (event.key === "Escape") setOpen(false);
   });
 })();
+
+// Botao flutuante do WhatsApp: aparece so depois que a pessoa sai do topo,
+// para nao cobrir os botoes da primeira tela.
+(() => {
+  const fab = document.querySelector(".wa-float");
+  if (!fab) return;
+  const update = () => fab.classList.toggle("is-visible", window.scrollY > 420);
+  update();
+  window.addEventListener("scroll", update, { passive: true });
+})();

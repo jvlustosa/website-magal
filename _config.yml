@@ -1,8 +1,8 @@
 title: Daniel Magalhães
-tagline: Mentoria para Concursos Públicos
+tagline: Da periferia de Fortaleza ao fisco. O concurso público foi a minha virada
 description: >-
-  Auditor Fiscal no Paraná, formado pelo ITA. Resultado, personalidade e presença digital.
-  Mentoria e capítulos em primeira pessoa para concursos de alto nível.
+  Da periferia de Fortaleza ao ITA, à Força Aérea e ao cargo de Auditor Fiscal no Paraná.
+  Uma vida mudada prova por prova, com reprovação no meio. A história e o caminho para quem quer passar.
 url: https://danielmagal.com.br
 baseurl: ""
 lang: pt-BR
@@ -16,15 +16,30 @@ author:
 
 substack: https://danielmagal.substack.com
 substack_subscribe: https://danielmagal.substack.com/subscribe
+instagram: https://www.instagram.com/daniel.magal/
+instagram_handle: "@daniel.magal"
+# Fotos pessoais do Daniel NUNCA entram no git (este repo e publico).
+# Elas ficam fora do repositorio e sao servidas deste endereco.
+fotos_url: https://danielmagal-fotos.vercel.app
+discursivas: https://magalconcursos.com.br/?utm_source=danielmagal&utm_medium=site&utm_campaign=site-pessoal
+
+# WhatsApp: numero no formato 55 + DDD + numero. Mensagens prontas por publico.
+whatsapp:
+  numero: "5512981488208"
+  msg_geral: "Oi, Daniel! Vim pelo seu site e quero conversar sobre concursos públicos."
+  msg_militar: "Oi, Daniel! Vim pelo seu site. Estou me preparando para vestibular militar (IME, ITA ou outra escola militar)."
+  msg_universitario: "Oi, Daniel! Vim pelo seu site. Estou me formando e ainda não sei bem para onde ir. Quero entender o caminho dos concursos públicos."
+  msg_transicao: "Oi, Daniel! Vim pelo seu site. Trabalho, não estou satisfeito com a minha carreira e quero entender o caminho dos concursos públicos."
 
 social:
   name: Daniel Magalhães
   links:
     - https://danielmagal.substack.com/
+    - https://www.instagram.com/daniel.magal/
 
 keywords: >-
-  Daniel Magalhães, Daniel Magal, mentoria concursos públicos, auditor fiscal,
-  ITA, alto rendimento, SEFAZ-PR, Paraná, mentalidade de atleta, concursos de alto nível
+  Daniel Magalhães, Daniel Magal, concursos públicos, auditor fiscal, ITA, transição de carreira,
+  concurso para engenheiros, SEFAZ-PR, Tesouro Nacional, concursos fiscais
 
 markdown: kramdown
 permalink: /:categories/:title/
@@ -40,7 +55,7 @@ defaults:
   - scope:
       path: ""
     values:
-      image: /assets/img/og.jpg
+      image: https://danielmagal-fotos.vercel.app/og.png
       sitemap: true
   - scope:
       path: ""
@@ -59,6 +74,9 @@ exclude:
   - vendor
   - README.md
   - vercel.json
+  - package.json
+  - package-lock.json
+  - node_modules
   - .ruby-version
   - .gitignore
 

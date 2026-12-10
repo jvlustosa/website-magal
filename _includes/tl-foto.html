@@ -1,0 +1,11 @@
+{%- comment -%}
+  Foto da linha do tempo (fotos reais do Daniel publicadas fora do git em site.fotos_url; ver _config.yml).
+  Uso: {% include tl-foto.html src="ita-primeira-farda" alt="..." cap="..." %}
+{%- endcomment -%}
+<figure class="tl-photo">
+  <picture>
+    <source srcset="{{ site.fotos_url }}/historia/{{ include.src }}.webp" type="image/webp">
+    <img src="{{ site.fotos_url }}/historia/{{ include.src }}.jpg" width="480" height="600" alt="{{ include.alt }}" loading="lazy" decoding="async">
+  </picture>
+  <figcaption>{{ include.cap }}</figcaption>
+</figure>

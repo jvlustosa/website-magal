@@ -2,18 +2,16 @@
 layout: page
 title: Contato
 kicker: Fale comigo
-lead: Se a mentoria ou os escritos fizeram sentido, o próximo passo é simples.
+lead: O caminho mais rápido é o WhatsApp. Me conta onde você está hoje.
 permalink: /contato/
-description: Contato de Daniel Magalhães para mentoria em concursos públicos e acompanhamento da jornada no Substack.
+description: Fale com Daniel Magalhães pelo WhatsApp. Para quem está se formando sem saber para onde ir ou trabalha e quer mudar de carreira por meio de concurso público.
 ---
 
-A conversa contínua está no Substack. É lá que publico os capítulos, os bastidores e o que estou pensando agora.
-
 <p class="cta-row">
-  {% include cta-substack.html %}
-  <a class="btn btn-ghost" href="mailto:danielmagal@substack.com">danielmagal@substack.com</a>
+  {% include cta-whatsapp.html publico="universitario" label="Estou me formando" %}
+  {% include cta-whatsapp.html publico="transicao" label="Trabalho e quero mudar de carreira" %}
 </p>
 
-Se você chegou até aqui procurando atalho, provavelmente este não é o lugar.
+Prefere acompanhar antes de conversar? Os bastidores do dia a dia estão no [Instagram {{ site.instagram_handle }}]({{ site.instagram }}), e os capítulos longos da história, no [Substack]({{ site.substack }}).
 
-Se chegou procurando método — e alguém que já errou, voltou e competiu de novo — então escreva.
+Se você chegou até aqui procurando atalho, provavelmente este não é o lugar. Se chegou procurando caminho, me chama.

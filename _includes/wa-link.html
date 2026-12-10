@@ -1,0 +1,11 @@
+{%- comment -%}
+  Link do WhatsApp com mensagem pronta por publico.
+  Uso: {% include wa-link.html publico="universitario" %}  (ou "transicao"; vazio = geral)
+  O numero e as mensagens ficam em _config.yml (whatsapp).
+{%- endcomment -%}
+{%- assign wa = site.whatsapp -%}
+{%- if include.publico == "universitario" -%}{%- assign msg = wa.msg_universitario -%}
+{%- elsif include.publico == "militar" -%}{%- assign msg = wa.msg_militar -%}
+{%- elsif include.publico == "transicao" -%}{%- assign msg = wa.msg_transicao -%}
+{%- else -%}{%- assign msg = wa.msg_geral -%}{%- endif -%}
+https://wa.me/{{ wa.numero }}?text={{ msg | url_encode | replace: "+", "%20" }}

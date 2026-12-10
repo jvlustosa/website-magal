@@ -2,8 +2,6 @@
 title: "A prosperidade nos concursos: minha jornada de alto rendimento"
 description: São 05h32. Café sem pressa. A rotina de quem já não acorda mergulhado nos estudos — e o caminho até chegar ali.
 date: 2025-09-15
-image: /assets/img/ita.webp
-image_alt: Jornada de alto rendimento
 substack: https://danielmagal.substack.com/p/a-prosperaridade-nos-concursos-minha
 ---
 

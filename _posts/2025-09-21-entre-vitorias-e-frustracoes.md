@@ -2,8 +2,6 @@
 title: "Entre vitórias e frustrações: a forja do alto desempenho"
 description: Os primeiros concursos quase sempre são os mais importantes.
 date: 2025-09-21
-image: /assets/img/banner.webp
-image_alt: Daniel Magal
 substack: https://danielmagal.substack.com/p/entre-vitorias-e-frustracoes-a-forja
 ---
 

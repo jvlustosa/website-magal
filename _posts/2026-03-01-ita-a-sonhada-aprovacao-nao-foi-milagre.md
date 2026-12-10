@@ -2,8 +2,6 @@
 title: "ITA: a sonhada aprovação não foi milagre. Foi método."
 description: Quando a frustração deixou de doer e começou a construir.
 date: 2026-03-01
-image: /assets/img/ita.webp
-image_alt: Instituto Tecnológico de Aeronáutica
 substack: https://danielmagal.substack.com/p/ita-a-sonhada-aprovacao-nao-foi-milagre
 ---
 
