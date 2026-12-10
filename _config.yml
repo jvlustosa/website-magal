@@ -18,6 +18,7 @@ substack: https://danielmagal.substack.com
 substack_subscribe: https://danielmagal.substack.com/subscribe
 instagram: https://www.instagram.com/daniel.magal/
 instagram_handle: "@daniel.magal"
+youtube: https://www.youtube.com/@profDanielMagal
 # Fotos pessoais do Daniel NUNCA entram no git (este repo e publico).
 # Elas ficam fora do repositorio e sao servidas deste endereco.
 fotos_url: https://danielmagal-fotos.vercel.app
@@ -44,6 +45,7 @@ social:
   links:
     - https://danielmagal.substack.com/
     - https://www.instagram.com/daniel.magal/
+    - https://www.youtube.com/@profDanielMagal
 
 keywords: >-
   Daniel Magalhães, Daniel Magal, concursos públicos, auditor fiscal, ITA, transição de carreira,
