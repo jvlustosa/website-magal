@@ -274,8 +274,11 @@ strong {
 
 /* ---------- Hero ---------- */
 .hero {
-  background:
-    radial-gradient(60rem 30rem at 85% 0%, rgba(212, 166, 74, 0.14), transparent 60%),
+  background: radial-gradient(
+      60rem 30rem at 85% 0%,
+      rgba(212, 166, 74, 0.14),
+      transparent 60%
+    ),
     linear-gradient(180deg, var(--navy) 0%, var(--navy-2) 100%);
   color: #fff;
   padding: clamp(2.2rem, 6vw, 4.5rem) 0 clamp(2rem, 4vw, 3rem);
@@ -682,8 +685,11 @@ strong {
 
 /* CTA final */
 .final-cta {
-  background:
-    radial-gradient(50rem 24rem at 50% 120%, rgba(31, 168, 85, 0.18), transparent 60%),
+  background: radial-gradient(
+      50rem 24rem at 50% 120%,
+      rgba(31, 168, 85, 0.18),
+      transparent 60%
+    ),
     var(--navy);
 }
 .final-cta .small {
@@ -1070,7 +1076,8 @@ blockquote {
 .path-photo img {
   width: calc(100% + 2 * clamp(1.4rem, 3vw, 2.2rem));
   max-width: none;
-  margin: calc(-1 * clamp(1.4rem, 3vw, 2.2rem)) calc(-1 * clamp(1.4rem, 3vw, 2.2rem)) 1.3rem;
+  margin: calc(-1 * clamp(1.4rem, 3vw, 2.2rem))
+    calc(-1 * clamp(1.4rem, 3vw, 2.2rem)) 1.3rem;
   aspect-ratio: 3 / 2;
   object-fit: cover;
   border-radius: var(--radius) var(--radius) 0 0;
