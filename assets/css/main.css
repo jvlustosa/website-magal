@@ -1224,6 +1224,33 @@ blockquote {
   color: var(--muted);
 }
 
+/* Texto dos posts justificado, com hifenização para não abrir buracos no celular */
+[itemprop="articleBody"] > p,
+[itemprop="articleBody"] > ul li,
+[itemprop="articleBody"] > ol li,
+[itemprop="articleBody"] > blockquote p {
+  text-align: justify;
+  -webkit-hyphens: auto;
+  hyphens: auto;
+}
+[itemprop="articleBody"] > p.tabela-fonte {
+  text-align: left;
+}
+/* Foto na largura do texto e print largo (rola de lado no celular) */
+.prose figure.foto-larga img,
+.prose figure.print-largo img {
+  max-width: 100%;
+  height: auto;
+}
+.prose figure.print-largo {
+  overflow-x: auto;
+}
+@media (max-width: 600px) {
+  .prose figure.print-largo img {
+    min-width: 44rem;
+  }
+}
+
 /* Modelo de artigo: trilha, autoria, sumário, tabelas, compartilhar, autor, leia também */
 .trilha {
   font-size: 0.85rem;

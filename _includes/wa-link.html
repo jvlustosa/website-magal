@@ -8,4 +8,5 @@
 {%- elsif include.publico == "militar" -%}{%- assign msg = wa.msg_militar -%}
 {%- elsif include.publico == "transicao" -%}{%- assign msg = wa.msg_transicao -%}
 {%- else -%}{%- assign msg = wa.msg_geral -%}{%- endif -%}
+{%- if page.wa_msg -%}{%- assign msg = page.wa_msg -%}{%- endif -%}
 https://wa.me/{{ wa.numero }}?text={{ msg | url_encode | replace: "+", "%20" }}
