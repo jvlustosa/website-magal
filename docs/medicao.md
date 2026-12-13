@@ -11,7 +11,7 @@ Os IDs ficam em `_config.yml`, bloco `medicao`. Campo vazio = ferramenta desliga
 | Google Analytics 4 | `G-W68RCBQQLF` | Ligado | analytics.google.com, conta Google do Daniel (a mesma do magalconcursos), propriedade **danielmagal** (569056560), fluxo "Site" |
 | Microsoft Clarity | `zqxjwedo1p` | Ligado | clarity.microsoft.com, projeto **danielmagal** (mapas de calor e gravações) |
 | Google Search Console | arquivo `googleed95bd87fdafda56.html` | Verificado (prefixo `https://danielmagal.com.br/`) | search.google.com/search-console |
-| Pixel da Meta | vazio | Desligado até começar anúncios | business.facebook.com → Gerenciador de Eventos |
+| Pixel da Meta | `1024747070070530` | Ligado (só com aceite de cookies) | business.facebook.com → Gerenciador de Eventos |
 | Google Tag Manager | vazio | Opcional | só se um dia usar um contêiner próprio |
 
 ## Consentimento (LGPD)

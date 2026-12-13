@@ -8,7 +8,7 @@ sitemap: false
 description: Política de privacidade do site de Daniel Magalhães.
 ---
 
-Atualizada em 10 de dezembro de 2026.
+Atualizada em 13 de dezembro de 2026.
 
 Este site é mantido por Daniel Magalhães e conta a minha trajetória até o concurso público. Aqui está, de forma direta, o que é coletado e para quê, conforme a Lei Geral de Proteção de Dados (Lei 13.709/2018).
 
@@ -21,7 +21,7 @@ Este site é mantido por Daniel Magalhães e conta a minha trajetória até o co
 
 - **Google Analytics:** estatísticas de visitas e cliques.
 - **Microsoft Clarity:** mapas de calor e gravações anônimas da navegação, para melhorar o site.
-- **Pixel da Meta**, se um dia eu anunciar no Instagram ou no Facebook: medir esses anúncios.
+- **Pixel da Meta:** medir e direcionar os meus anúncios no Instagram e no Facebook.
 
 Sem o seu aceite, essas ferramentas não gravam cookies. O Google Analytics pode receber apenas sinais anônimos, sem cookies.
 
