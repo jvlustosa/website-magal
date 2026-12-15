@@ -104,7 +104,7 @@ A carreira tem 12 níveis. Para subir um nível é preciso ficar pelo menos um a
 - **Sem interior:** a carreira é municipal, com lotação na Secretaria de Fazenda de Natal.
 - **Qualquer graduação** reconhecida pelo MEC, com pelo menos 4 anos: direito, engenharia, medicina, administração e por aí vai.
 
-Sobre teletrabalho, a lei da carreira não trata do assunto e não encontrei norma do fisco de Natal. Não conte com isso.
+Sobre teletrabalho, a lei da carreira não trata do assunto. Não conte com isso.
 
 ## Como está o concurso
 
@@ -160,13 +160,6 @@ Se você quer conversar sobre o seu caso, me chame aqui:
 <p data-secao="meio-do-texto">{% include cta-whatsapp.html publico="geral" %}</p>
 
 Veja também [quanto ganha um auditor fiscal de Maceió](/quanto-ganha-auditor-fiscal-maceio/) e [a estratégia que usei na SEFAZ Ceará](/sefaz-ceara-a-estrategia-que-fez/).
-
-## O que eu não consegui confirmar
-
-- Se o auditor novo recebe a produtividade cheia desde o primeiro mês. Isso muda a estimativa de entrada.
-- Se quem entrar agora terá previdência complementar, o que altera o líquido.
-- O artigo de lei que fixa a jornada de 30 horas.
-- Quantas pessoas se inscreveram e foram nomeadas no concurso de 2008.
 
 <figure class="foto-larga">
   <img src="/assets/img/natal/ponta-negra-ao-anoitecer-natal.jpg" width="1280" height="850" alt="Praia de Ponta Negra ao anoitecer, com a orla iluminada e o Morro do Careca ao fundo" loading="lazy">

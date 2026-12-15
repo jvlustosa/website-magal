@@ -147,13 +147,6 @@ Se você quer conversar sobre o seu caso, me chame aqui:
 
 Também contei como foi a minha preparação em [SEFAZ Ceará: a estratégia que fez diferença](/sefaz-ceara-a-estrategia-que-fez/).
 
-## O que eu não consegui confirmar
-
-- Se o teto de desembargador resistiria a um questionamento na Justiça. A Constituição, como regra, limita o servidor do município ao salário do prefeito. Se o teto mudar, o valor máximo muda junto.
-- Como é paga a produtividade nos primeiros meses de um auditor novo.
-- Qual ato explica as 30 horas que aparecem no portal.
-- Como a previdência complementar afeta o líquido de quem entrar agora.
-
 <figure class="foto-larga">
   <img src="/assets/img/maceio/praia-de-pajucara-maceio.jpg" width="1280" height="852" alt="Barcos de pesca no mar verde da praia de Pajuçara, em Maceió" loading="lazy">
   <figcaption>Pajuçara, Maceió. Foto: Mario Roberto Durán Ortiz, <a href="https://commons.wikimedia.org/wiki/File:Praia_Paju%C3%A7ara_Macei%C3%B3_04_2015_3266.JPG" rel="noopener">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a>.</figcaption>
