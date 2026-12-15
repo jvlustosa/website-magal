@@ -4,7 +4,7 @@ description: "Cerca de R$ 18 mil líquidos na entrada (estimativa), 30 horas, 60
 date: 2026-12-15 16:00:00 -0300
 publico: geral
 wa_msg: "Oi, Daniel! Li seu artigo sobre o ISS Natal e quero conversar sobre concursos."
-image: https://danielmagal.com.br/assets/img/natal/praia-de-ponta-negra-morro-do-careca-natal.jpg
+image: https://danielmagal.com.br/assets/img/natal/capa-iss-natal-ponta-negra.jpg
 permalink: /concurso-iss-natal-salario/
 ---
 

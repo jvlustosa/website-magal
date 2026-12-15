@@ -4,7 +4,7 @@ description: "Pela lei e pela folha de outubro de 2026, o cargo chega a R$ 56,5 
 date: 2026-12-13 10:00:00 -0300
 publico: geral
 wa_msg: "Oi, Daniel! Li seu artigo sobre o auditor fiscal de Maceió e quero conversar sobre concursos."
-image: https://danielmagal.com.br/assets/img/maceio/orla-ponta-verde-maceio.jpg
+image: https://danielmagal.com.br/assets/img/maceio/capa-auditor-fiscal-maceio.jpg
 ---
 
 <figure class="foto-larga">
