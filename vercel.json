@@ -154,7 +154,16 @@
       ]
     },
     {
-      "source": "/googleed95bd87fdafda56(.html)?/?",
+      "source": "/googleed95bd87fdafda56.html",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
+    },
+    {
+      "source": "/googleed95bd87fdafda56/",
       "headers": [
         {
           "key": "X-Robots-Tag",
